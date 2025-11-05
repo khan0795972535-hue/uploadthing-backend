@@ -1,0 +1,9 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "api/get-upload-url.js", "use": "@vercel/node" }
+  ],
+  "routes": [
+    { "src": "/api/get-upload-url", "dest": "/api/get-upload-url.js" }
+  ]
+}
